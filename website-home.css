@@ -1,0 +1,162 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+    height: 100vh;
+}
+/* BACKGROUND */
+body {
+  background-image: url("../website-assignment/Pics/mclaren-bg.jpg");
+  background-size: cover;       /* always covers screen without stretching */
+  background-repeat: no-repeat; /* no repetition */
+  background-position: center;  
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+/* HEADER */
+.header {
+  backdrop-filter: blur(8px);   /* blur effect */
+  color: #000;
+  font-size: 18px;
+  padding: 20px;
+  text-align: center;
+}
+
+.header-subtitle {
+  font-size: 16px;
+  color: #000;
+  text-align: center;
+}
+
+/* MENU BAR */
+.menu {
+  backdrop-filter: blur(8px);
+  display: flex;                 /* flexbox for responsive layout */
+  justify-content: space-between;
+  align-items: center;
+  padding: 0;
+  text-align: center;
+  gap: 8px;                      /* spacing between menu items */
+}
+
+/* MENU BUTTONS - base style */
+.drivers,
+.teamP,
+.contact {
+  flex: 1;                       /* equal width */
+  border-radius: 6px;
+  padding: 10px;
+  text-transform: uppercase;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  text-decoration: none;
+  transition: 0.4s;              /* smooth hover */
+}
+
+/* DRIVERS button */
+.drivers {
+  background-color: #0d3b66;
+  color: #cad2c5;
+}
+.drivers:hover {
+  background-color: #680404;
+  box-shadow: 2px 4px 6px #060303;
+  cursor: pointer;
+}
+
+/* TEAM button */
+.teamP {
+  background-color: #ee964b;
+  color: #000;
+}
+.teamP:hover {
+  background-color: #da761f;
+  box-shadow: 2px 4px 6px rgb(43, 27, 13);
+  cursor: pointer;
+}
+
+/* CONTACT button */
+.contact {
+  background-color: #94401f;
+  color: #cad2c5;
+}
+.contact:hover {
+  background-color: #782d0f;
+  box-shadow: 2px 4px 6px #1d0d07;
+  cursor: pointer;
+}
+
+/* ARTICLE bubbles */
+.article-redbull,
+.article-mclaren {
+  backdrop-filter: blur(6px);
+  border-radius: 16px;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 12px;
+  flex: auto;
+  margin: 10px auto;
+  max-width: 800px;              /* limit width for readability */
+}
+.article-redbull:hover,
+.article-mclaren:hover {
+  background-color: #000;
+  opacity: 0.65;
+}
+
+/* RESPONSIVE MEDIA QUERIES   */
+/*---------------------------*/
+/* MOBILE - max 600px */
+@media screen and (max-width: 600px) {
+  .menu {
+    flex-direction: column;      /* stack buttons vertically */
+    gap: 10px;
+  }
+
+  .drivers,
+  .teamP,
+  .contact {
+    font-size: 14px;             /* smaller text */
+    padding: 12px;
+    width: 100%;                 /* full width */
+  }
+
+  body {
+    background-position: top center; /* focus on the top part of the image on mobile */
+    background-attachment: scroll;   /* prevent fixed background on small screens */
+  }
+}
+
+/* TABLET - between 601px and 1024px */
+@media screen and (min-width: 601px) and (max-width: 1024px) {
+  .menu {
+    flex-wrap: wrap;             /* wrap items if needed */
+  }
+
+  .drivers,
+  .teamP,
+  .contact {
+    flex: 1 1 45%;               /* two per row */
+    margin: 4px;
+  }
+}
+
+/* LARGE DESKTOP - 1200px and above */
+@media screen and (min-width: 1200px) {
+  body {
+    background-position: center; /* recenter background */
+  }
+
+  .drivers,
+  .teamP,
+  .contact {
+    font-size: 18px;             /* bigger text for big screens */
+  }
+}

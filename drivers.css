@@ -1,0 +1,162 @@
+ *{
+  box-sizing: border-box;
+}
+
+html {
+  height: 100vh;
+}
+
+body {
+  background-color: #0d3b66;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  margin: 0;
+  font-family: Arial;
+}
+
+.header {
+  text-align: center;
+  font-family:Arial;
+}
+
+.main {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.main.top {
+  align-items: flex-end;    
+}
+
+.main.bottom {
+  align-items: flex-start;
+}
+
+/*MENU STYLE*/
+.menu {
+  background-color: #16548e;   /*colour for the menu*/
+  color: aliceblue;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.menu li {
+  display: inline-block;
+  position: relative;   /* imp for drop down */
+  padding: 6px;
+}
+
+.menu a {
+  color: aliceblue;
+  text-decoration: none;
+  padding: 6px 12px;
+  display: inline-block;
+}
+
+.menu a:hover {
+  background-color: #0c477f;  /*colour for hover*/
+  border-radius: 15px;
+  transition: 0.2s;
+}
+
+/*DROP-DOWN MENU*/
+.submenu {
+  background-color: #16548e;
+  color: aliceblue;
+  display: none; /* first invisible until hovered*/
+  position: absolute; 
+  top: 100%;
+  left: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  min-width: 160px;
+}
+
+.submenu li {
+  display: block;
+  padding: 8px 12px;
+}
+
+.submenu li a {
+  display: block;
+  color: aliceblue;
+}
+
+.submenu li a:hover {
+  background-color: #144774;
+  border-radius: 15px;  
+  transition: 0.2s;
+}
+
+.submenu-trigger:hover .submenu { /*it stays fixed when hovered on*/
+  display: block;
+}
+
+.home-button:link,
+.home-button {
+  color: aliceblue;
+}
+
+.home-button:link,
+.home-button:visited {
+  text-decoration: none;
+}
+
+.contact-button:link,
+.contact-button {
+  text-decoration: none;
+}
+
+/* DRIVERS PICS*/
+
+.container {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+
+.max {
+  border-radius: 10px;
+  display: block;
+  margin: 20px auto;
+  width: 20%;
+}
+
+.describe-max {
+  text-align: center;
+  color: #fff;
+}
+
+.yuki {
+  border-radius: 10px;
+  display: block;
+  margin: 20px auto;
+  width: 20%;
+}
+
+.describe-yuki {
+  text-align: center;
+  color: #fff;
+}
+
+/*FOOTER*/
+footer {
+  background-color: #16548e;
+  color: white;
+  padding: 20px;
+  margin: 0px;
+  text-align: center;
+}
+
+@media screen and (max-width: 600px) {
+  .main {
+    padding: 2px;
+  }
+}

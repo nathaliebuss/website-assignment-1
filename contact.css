@@ -1,0 +1,210 @@
+/* contact */
+*{
+  box-sizing: border-box;
+}
+
+html {
+  height: 100vh;
+}
+
+body {
+  background-image: url("Pics/background2.jpg");
+  backdrop-filter: blur(0px);
+  background-position: center;
+  background-repeat: no-repeat; 
+  display: flex;
+  flex-direction: column;
+  height: 100%; /* added height so that flex grow can work */
+  margin: auto;
+}
+
+.search-bar {
+  background-color: #bb6442;
+  font-family: arial;
+  color: aliceblue;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.search-bar li {
+  display: inline-block;
+  position: relative; /* important for drop down */
+  padding: 6px;
+}
+
+.search-bar a {
+  color: aliceblue;
+  text-decoration: none;
+  padding: 6px 12px;
+  display: inline-block;
+}
+
+.search-bar a:hover {
+  background-color: #8f4527;
+  border-radius: 15px;
+  transition: 0.2s;
+}
+
+.submenu {
+  background-color: #bb6442;
+  color: aliceblue;
+  display: none; /* first invisible*/
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  min-width: 160px;
+}
+
+.submenu li {
+  display: block;
+  padding: 8px 12px;
+}
+
+.submenu li a {
+  display: block;
+  color: aliceblue;
+}
+
+.submenu li a:hover {
+  background-color: #8f4527;
+  border-radius: 15px;
+  transition: 0.2s;
+}
+
+/* it's for drop down */
+.submenu-trigger:hover .submenu {
+  display: block;
+}
+
+.home-button:link,
+.home-button {
+  color: aliceblue;
+}
+
+.home-button:link,
+.home-button:visited {
+  text-decoration: none;
+}
+
+.contact-button:link,
+.contact-button {
+  text-decoration: none;
+}
+
+.contact {
+  padding: 60px;
+  background-color: #ebc1ac; /* color matching the other pages */
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #ad4d28; /* matching the theme */
+  font-family: arial; /* maching font with the other pages */
+}
+
+.contact .group {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.contact .group .text {
+  font-size: 18px;
+  font-weight: 400;
+  color: #666;
+  max-width: 750px;
+  line-height: 1.8;
+  font-family: 'Open Sans', sans-serif;
+}
+
+/* Contact box style */
+
+/*made the container for the body to push footer down*/
+.mainflex {
+  display: flex;
+  flex-grow: 1;
+  flex-direction: column;
+}
+
+log-in {
+  border-radius: 15px; /* Rounded corners */
+  box-shadow: 0 8px 20px #0000; /* Subtle shadow */
+  flex-direction: column;
+  font-family: arial;
+  display: flex;
+  width: 500px; /*change to width:550px; for it to be wider and add media query to adjust for smaller screen */
+  margin: 40px auto;
+  background: #d06f48;
+  padding: 30px;
+  margin-bottom: 15%;
+  margin-top:15%;
+}
+
+log-in label {
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #fffdfd;
+  font-size: 16px;
+}
+
+log-in input, 
+log-in textarea {
+  padding: 12px;
+  margin-bottom: 20px;
+  border-radius: 8px; /* Rounded input fields */
+  border: 1px solid #eeeaea;
+  font-size: 16px;
+  transition: border-color 0.3s;
+}
+
+log-in button {
+  padding: 12px 20px;
+  background-color: #fb7850;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+log-in button:hover {
+  background-color: #da4b20;
+  transform: translateY(-2px); /* lift effect when over */
+}
+
+log-in button:active {
+  transform: translateY(0); /* Return to the normal position */
+}
+
+footer {
+  background-color: #bb6442;
+  color: white;
+  font-family: arial;
+  padding: 4px;
+  text-align: center;
+}
+
+/*MEDIA QUERIES*/
+/*PhONE*/
+@media screen and (max-width: 600px) {
+ log-in {
+  width: 300px;
+ }
+}
+
+/*TABLET*/
+@media screen and (min-width: 601px) and (max-width: 1024px) {
+  log-in {
+    width: 340px;
+  }
+}

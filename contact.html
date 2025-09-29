@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    <!-- manu bar -->
+<nav>  <!--manu bar inside of the body is the better way to do it-->
+  <ul class="search-bar">
+    <li><a class="home-button" href="website-home.html">Home</a></li> <!-- A=adress -->
+
+    <li class="submenu-trigger">
+      <a href="#">About</a>
+      <ul class="submenu">
+        <li><a href="drivers.html">Drivers</a></li>
+        <li><a href="TeamP.html">Team Principle</a></li>
+      </ul>
+    </li>
+    <li><a class="contact-button active" href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+
+   <!-- Contact part -->
+    <main class="mainflex"> <!--made a container for the main body so it can grow and push footer down-->
+<section class="contact">
+    <h2>Contact Me</h2>
+    <div class="group">
+        <div class="text">
+           Tell me about your favourite team!
+        </div>
+    </div>
+</section>
+     
+        <log-in id="contact-part">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" required> <!--"required"= cant send in without it being filled-->
+
+            <label for="email">Your Email</label>
+            <input type="email" id="email" required>
+
+            <label for="message">Your Message</label>
+            <textarea id="message" required></textarea>
+
+            <button type="submit">Send Message!</button>
+        </log-in>
+    </section>
+    </main>
+
+    <!-- footer -->
+    <footer id="footer" class="footer">
+        <p>&copy; I love food!</p>
+    </footer>
+</body>
+</html>
