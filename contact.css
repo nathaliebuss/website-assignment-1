@@ -101,6 +101,10 @@ body {
   text-align: center;
 }
 
+.contact-button.active {
+  text-decoration: underline;
+}
+
 .contact h2 {
   font-size: 36px;
   font-weight: 700;
@@ -126,6 +130,8 @@ body {
 }
 
 /* Contact box style */
+
+/*made the container for the body to push footer down*/
 .mainflex {
   display: flex;
   flex-grow: 1;
@@ -138,7 +144,7 @@ log-in {
   flex-direction: column;
   font-family: arial;
   display: flex;
-  width: 500px;
+  width: 500px; /*change to width:550px; for it to be wider and add media query to adjust for smaller screen */
   margin: 40px auto;
   background: #d06f48;
   padding: 30px;
@@ -157,7 +163,7 @@ log-in input,
 log-in textarea {
   padding: 12px;
   margin-bottom: 20px;
-  border-radius: 8px; /* Rounded text buuble */
+  border-radius: 8px; /* Rounded input fields */
   border: 1px solid #eeeaea;
   font-size: 16px;
   transition: border-color 0.3s;
@@ -193,7 +199,7 @@ footer {
 }
 
 /*MEDIA QUERIES*/
-/*PHONE*/
+/*PhONE*/
 @media screen and (max-width: 600px) {
  log-in {
   width: 300px;

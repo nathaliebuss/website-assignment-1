@@ -20,10 +20,21 @@ body {
   font-family: Arial;
 }
 
+
 .main {
   flex-grow: 1;
-
+  display: flex;
+  justify-content: center;
 }
+
+.main.top {
+  align-items: flex-end;    
+}
+
+.main.bottom {
+  align-items: flex-start;
+}
+
 
 .menu {
   background-color: #b75f1b;
@@ -81,6 +92,10 @@ body {
   transition: 0.2s;
 }
 
+.menu .active {
+  text-decoration: underline;
+}
+
 /* open with mouse on that */
 .submenu-trigger:hover .submenu {
   display: block;
@@ -127,32 +142,7 @@ body {
   text-align: center;
   color: #fff;
 }
-/*--------------------
-.max {
-  border-radius: 10px;
-  display: block;
-  margin: 20px auto;
-  width:40%;
-  height: 40%;
-}
 
-.describe-max {
-  text-align: center;
-  color: #fff;
-}
-
-.yuki {
-  border-radius: 10px;
-  display: block;
-  margin: 20px auto;
-  width: 20%;
-}
-
-.describe-yuki {
-  text-align: center;
-  color: #fff;
-}
------------------------------*/
 footer {
   background-color: #b75f1b;
   color: white;

@@ -62,6 +62,10 @@ body {
   transition: 0.2s;
 }
 
+.menu .active {
+  text-decoration: underline;
+}
+
 /*DROP-DOWN MENU*/
 .submenu {
   background-color: #16548e;
@@ -122,6 +126,7 @@ body {
   justify-content: center;
   gap: 24px;
 }
+
 .container img {
   border-radius: 10px;
   display: block;
@@ -151,4 +156,23 @@ footer {
   .main {
     padding: 2px;
   }
+
+  @media screen and (max-width: 600px) {
+  .main {
+    padding: 2px;
+  }
+
+  .max {
+  border-radius: 10px;
+  display: block;
+  margin: 20px auto;
+}
+
+.yuki {
+  border-radius: 10px;
+  display: block;
+  margin: 20px auto;
+}
+
+}
 }
