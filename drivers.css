@@ -111,6 +111,7 @@ body {
   text-decoration: none;
 }
 
+
 /* DRIVERS PICS*/
 
 .container {
@@ -121,24 +122,15 @@ body {
   justify-content: center;
   gap: 24px;
 }
-
-.max {
+.container img {
   border-radius: 10px;
   display: block;
   margin: 20px auto;
-  width: 20%;
 }
 
 .describe-max {
   text-align: center;
   color: #fff;
-}
-
-.yuki {
-  border-radius: 10px;
-  display: block;
-  margin: 20px auto;
-  width: 20%;
 }
 
 .describe-yuki {

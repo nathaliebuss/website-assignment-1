@@ -9,7 +9,7 @@ html {
 }
 /* BACKGROUND */
 body {
-  background-image: url("../website-assignment/Pics/mclaren-bg.jpg");
+  background-image: url("./Pics/background2.jpg");
   background-size: cover;       /* always covers screen without stretching */
   background-repeat: no-repeat; /* no repetition */
   background-position: center;  
@@ -57,7 +57,7 @@ body {
   font-family: Arial, sans-serif;
   text-decoration: none;
   transition: 0.4s;              /* smooth hover */
-}
+} 
 
 /* DRIVERS button */
 .drivers {
@@ -123,14 +123,14 @@ body {
   .drivers,
   .teamP,
   .contact {
-    font-size: 14px;             /* smaller text */
+    font-size: 14px;            
     padding: 12px;
-    width: 100%;                 /* full width */
+    width: 100%;                
   }
 
   body {
-    background-position: top center; /* focus on the top part of the image on mobile */
-    background-attachment: scroll;   /* prevent fixed background on small screens */
+    background-position: top center; 
+    background-attachment: scroll;  
   }
 }
 
@@ -145,18 +145,5 @@ body {
   .contact {
     flex: 1 1 45%;               /* two per row */
     margin: 4px;
-  }
-}
-
-/* LARGE DESKTOP - 1200px and above */
-@media screen and (min-width: 1200px) {
-  body {
-    background-position: center; /* recenter background */
-  }
-
-  .drivers,
-  .teamP,
-  .contact {
-    font-size: 18px;             /* bigger text for big screens */
   }
 }
