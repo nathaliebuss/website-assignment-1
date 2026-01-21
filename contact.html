@@ -35,18 +35,19 @@
     </div>
 </section>
      
-        <log-in id="contact-part">
-            <label for="name">Your Name</label>
-            <input type="text" id="name" required> <!--"required"= cant send in without it being filled-->
+       <form class="contact" id="contact-part" action="mailto:yourname@example.com" method="post" enctype="text/plain">
+    
+        <label  class="contact-part"  for="name">Your Name</label>
+        <input type="text" id="name" name="Name" required> 
 
-            <label for="email">Your Email</label>
-            <input type="email" id="email" required>
+        <label class="contact-part" for="email">Your Email</label>
+        <input type="email" id="email" name="Email" required>
 
-            <label for="message">Your Message</label>
-            <textarea id="message" required></textarea>
+        <label  class="contact-part" for="message">Your Message</label>
+        <textarea id="message" name="Message" required></textarea>
 
-            <button type="submit">Send Message!</button>
-        </log-in>
+        <button class="contact-button"  type="submit">Send Message!</button>
+</form>
     </section>
     </main>
 
